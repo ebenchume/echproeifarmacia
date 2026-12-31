@@ -1,0 +1,6 @@
+{
+  "name": "Farmácia ECHPRO",
+  "description": "Farmácia moderna na Vila de Massinga, Inhambane, Moçambique. Catálogo de medicamentos, encomendas com M-Pesa e e-Mola, entrega ao domicílio e serviços de saúde.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
